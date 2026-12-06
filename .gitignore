@@ -1,0 +1,28 @@
+# Python & Environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+
+# Model Weights & Dataset Mentah (di-ignore sesuai aturan repo)
+*.pt
+models/*.pt
+!models/.gitkeep
+Dataset/
+
+# IDE, OS, & Screenshot Referensi Lokal
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+contoh*.png
+
+# Logs & Temp
+*.log
+tmp/
+runs/
